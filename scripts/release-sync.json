@@ -1,0 +1,25 @@
+{
+  "fields": [
+    {
+      "path": "package.json",
+      "pattern": "^  \"version\": \"(?P<version>\\d+\\.\\d+\\.\\d+)\",?$"
+    },
+    {
+      "path": "qtty-node/package.json",
+      "pattern": "^  \"version\": \"(?P<version>\\d+\\.\\d+\\.\\d+)\",?$"
+    },
+    {
+      "path": "qtty-web/package.json",
+      "pattern": "^  \"version\": \"(?P<version>\\d+\\.\\d+\\.\\d+)\",?$"
+    },
+    {
+      "path": "qtty-node/package-lock.json",
+      "pattern": "^  \"version\": \"(?P<version>\\d+\\.\\d+\\.\\d+)\",?$"
+    },
+    {
+      "path": "qtty-node/package-lock.json",
+      "pattern": "^      \"name\": \"@siderust/qtty\",\\n      \"version\": \"(?P<version>\\d+\\.\\d+\\.\\d+)\",$"
+    }
+  ],
+  "cargo_locks": []
+}

@@ -38,7 +38,7 @@ pub fn convert(value: f64, from_unit: &str, to_unit: &str) -> Result<f64, JsValu
     let src = parse_unit(from_unit)?;
     let dst = parse_unit(to_unit)?;
     registry::convert_value(value, src, dst)
-        .map_err(|code| JsValue::from_str(&format!("Conversion error (code {})", code)))
+        .map_err(|code| JsValue::from_str(&format!("Conversion error (code {})", code as i32)))
 }
 
 #[wasm_bindgen(js_name = "isCompatible")]
