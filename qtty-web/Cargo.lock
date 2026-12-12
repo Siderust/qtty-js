@@ -309,7 +309,7 @@ dependencies = [
 
 [[package]]
 name = "qtty"
-version = "0.4.0"
+version = "0.8.7"
 dependencies = [
  "qtty-core",
  "qtty-derive",
@@ -317,7 +317,7 @@ dependencies = [
 
 [[package]]
 name = "qtty-core"
-version = "0.4.0"
+version = "0.8.7"
 dependencies = [
  "libm",
  "qtty-derive",
@@ -326,7 +326,7 @@ dependencies = [
 
 [[package]]
 name = "qtty-derive"
-version = "0.4.0"
+version = "0.8.7"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -335,13 +335,12 @@ dependencies = [
 
 [[package]]
 name = "qtty-ffi"
-version = "0.4.0"
+version = "0.8.7"
 dependencies = [
  "cbindgen",
  "qtty",
  "quote",
  "serde",
- "serde_json",
  "syn",
 ]
 
